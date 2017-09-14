@@ -50,6 +50,6 @@ In the same Terminal, run:
 jupyter-notebook
 ```
 
-This will open a browser window showing files and folders in the current directory. Jupyter notebook files are conventially named with an `.ipynb` extension, reflecting their derivation from IPython notebooks.
+This will open a browser window showing files and folders in the current directory. Jupyter notebook files are conventionally named with an `.ipynb` extension, reflecting their derivation from IPython notebooks.
 
 You are now ready to use the lab notebooks in this repository.
