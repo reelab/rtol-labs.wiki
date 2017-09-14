@@ -2,7 +2,7 @@
 
 These days, scientific data analysis is increasingly done with open-source software (i.e., freely available to use and modify), especially in high-level programming languages such as R and Python. For our labs, we will use [Jupyter](https://jupyter.org), a web application with "kernels" for executing code in various languages, and [Jupyter notebooks](http://jupyter-notebook.readthedocs.io/en/latest/notebook.html), which allow you to organize "cells" of documentation, source code, and the results of code execution into self-contained, self-explanatory documents.
 
-Our lab exercises are written as Jupyter notebooks, and are available from the [course website](https://sites.google.com/a/fieldmuseum.org/rtol/lab-exercises). To open these files, we need to install and run Jupyter.
+Our lab exercises are written as Jupyter notebooks. To open these files, we need to install and run Jupyter.
 
 ## 1 Install the Miniconda Python 3 distribution
 
