@@ -44,6 +44,8 @@ Your Terminal prompt should now begin with `(rtol)`.
 
 ## Run Jupyter
 
+In the same Terminal, run:
+
 ```bash
 jupyter-notebook
 ```
