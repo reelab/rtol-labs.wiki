@@ -8,7 +8,7 @@ Our lab exercises are written as Jupyter notebooks. To open these files, we need
 
 Jupyter is written in Python and we will use Python in our notebooks. So, the first step is to install Python. While Python comes pre-installed on Mac and Linux systems, we will use [Miniconda](https://conda.io/miniconda.html), which is a separate installation of Python that is private to you (so you could repeat the process below on your personal computer, a shared Linux system, etc. It's a good way to install Python on Windows.) Miniconda includes [conda](https://conda.io/docs), a system that makes it easy to install a wide range of open-source libraries (a.k.a. modules or packages) available for scientific analysis.
 
-In a web browser, navigate to [https://conda.io/miniconda.html] and download the Python 3.6 Mac OS X 64-bit bash installer, or use this [direct link](https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh).
+In a web browser, navigate to <https://conda.io/miniconda.html> and download the Python 3.6 Mac OS X 64-bit bash installer, or use this [direct link](https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh).
 
 Open a Terminal and run the installer (assuming it is now in the `Downloads` folder):
 
